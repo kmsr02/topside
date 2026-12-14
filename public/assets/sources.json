@@ -1,0 +1,6 @@
+{
+  "poppy.png": "Pre-existing user-requested illustration: output/imagegen/main-paint-warrior-v2.png; copied without pixel edits.",
+  "champions/*.png": "Riot Games Data Dragon 16.22.1; canonical champion portraits. https://ddragon.leagueoflegends.com/",
+  "fonts/Gaegu-Bold.ttf": "Google Fonts Gaegu, SIL Open Font License; fonts/OFL.txt",
+  "tier-badges": "LOL.PS statistics page inline SVG badges, observed 2026-11-16; shape and numeral paths reproduced in champions.js."
+}

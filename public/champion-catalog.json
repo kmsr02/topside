@@ -1,0 +1,1040 @@
+[
+  {
+    "id": 266,
+    "name": "아트록스",
+    "englishName": "Aatrox",
+    "key": "Aatrox"
+  },
+  {
+    "id": 103,
+    "name": "아리",
+    "englishName": "Ahri",
+    "key": "Ahri"
+  },
+  {
+    "id": 84,
+    "name": "아칼리",
+    "englishName": "Akali",
+    "key": "Akali"
+  },
+  {
+    "id": 166,
+    "name": "아크샨",
+    "englishName": "Akshan",
+    "key": "Akshan"
+  },
+  {
+    "id": 12,
+    "name": "알리스타",
+    "englishName": "Alistar",
+    "key": "Alistar"
+  },
+  {
+    "id": 799,
+    "name": "암베사",
+    "englishName": "Ambessa",
+    "key": "Ambessa"
+  },
+  {
+    "id": 32,
+    "name": "아무무",
+    "englishName": "Amumu",
+    "key": "Amumu"
+  },
+  {
+    "id": 34,
+    "name": "애니비아",
+    "englishName": "Anivia",
+    "key": "Anivia"
+  },
+  {
+    "id": 1,
+    "name": "애니",
+    "englishName": "Annie",
+    "key": "Annie"
+  },
+  {
+    "id": 523,
+    "name": "아펠리오스",
+    "englishName": "Aphelios",
+    "key": "Aphelios"
+  },
+  {
+    "id": 22,
+    "name": "애쉬",
+    "englishName": "Ashe",
+    "key": "Ashe"
+  },
+  {
+    "id": 136,
+    "name": "아우렐리온 솔",
+    "englishName": "Aurelion Sol",
+    "key": "AurelionSol"
+  },
+  {
+    "id": 893,
+    "name": "오로라",
+    "englishName": "Aurora",
+    "key": "Aurora"
+  },
+  {
+    "id": 268,
+    "name": "아지르",
+    "englishName": "Azir",
+    "key": "Azir"
+  },
+  {
+    "id": 432,
+    "name": "바드",
+    "englishName": "Bard",
+    "key": "Bard"
+  },
+  {
+    "id": 200,
+    "name": "벨베스",
+    "englishName": "Bel'Veth",
+    "key": "Belveth"
+  },
+  {
+    "id": 53,
+    "name": "블리츠크랭크",
+    "englishName": "Blitzcrank",
+    "key": "Blitzcrank"
+  },
+  {
+    "id": 63,
+    "name": "브랜드",
+    "englishName": "Brand",
+    "key": "Brand"
+  },
+  {
+    "id": 201,
+    "name": "브라움",
+    "englishName": "Braum",
+    "key": "Braum"
+  },
+  {
+    "id": 233,
+    "name": "브라이어",
+    "englishName": "Briar",
+    "key": "Briar"
+  },
+  {
+    "id": 51,
+    "name": "케이틀린",
+    "englishName": "Caitlyn",
+    "key": "Caitlyn"
+  },
+  {
+    "id": 164,
+    "name": "카밀",
+    "englishName": "Camille",
+    "key": "Camille"
+  },
+  {
+    "id": 69,
+    "name": "카시오페아",
+    "englishName": "Cassiopeia",
+    "key": "Cassiopeia"
+  },
+  {
+    "id": 31,
+    "name": "초가스",
+    "englishName": "Cho'Gath",
+    "key": "Chogath"
+  },
+  {
+    "id": 42,
+    "name": "코르키",
+    "englishName": "Corki",
+    "key": "Corki"
+  },
+  {
+    "id": 122,
+    "name": "다리우스",
+    "englishName": "Darius",
+    "key": "Darius"
+  },
+  {
+    "id": 131,
+    "name": "다이애나",
+    "englishName": "Diana",
+    "key": "Diana"
+  },
+  {
+    "id": 119,
+    "name": "드레이븐",
+    "englishName": "Draven",
+    "key": "Draven"
+  },
+  {
+    "id": 36,
+    "name": "문도 박사",
+    "englishName": "Dr. Mundo",
+    "key": "DrMundo"
+  },
+  {
+    "id": 245,
+    "name": "에코",
+    "englishName": "Ekko",
+    "key": "Ekko"
+  },
+  {
+    "id": 60,
+    "name": "엘리스",
+    "englishName": "Elise",
+    "key": "Elise"
+  },
+  {
+    "id": 28,
+    "name": "이블린",
+    "englishName": "Evelynn",
+    "key": "Evelynn"
+  },
+  {
+    "id": 81,
+    "name": "이즈리얼",
+    "englishName": "Ezreal",
+    "key": "Ezreal"
+  },
+  {
+    "id": 9,
+    "name": "피들스틱",
+    "englishName": "Fiddlesticks",
+    "key": "Fiddlesticks"
+  },
+  {
+    "id": 114,
+    "name": "피오라",
+    "englishName": "Fiora",
+    "key": "Fiora"
+  },
+  {
+    "id": 105,
+    "name": "피즈",
+    "englishName": "Fizz",
+    "key": "Fizz"
+  },
+  {
+    "id": 3,
+    "name": "갈리오",
+    "englishName": "Galio",
+    "key": "Galio"
+  },
+  {
+    "id": 41,
+    "name": "갱플랭크",
+    "englishName": "Gangplank",
+    "key": "Gangplank"
+  },
+  {
+    "id": 86,
+    "name": "가렌",
+    "englishName": "Garen",
+    "key": "Garen"
+  },
+  {
+    "id": 150,
+    "name": "나르",
+    "englishName": "Gnar",
+    "key": "Gnar"
+  },
+  {
+    "id": 79,
+    "name": "그라가스",
+    "englishName": "Gragas",
+    "key": "Gragas"
+  },
+  {
+    "id": 104,
+    "name": "그레이브즈",
+    "englishName": "Graves",
+    "key": "Graves"
+  },
+  {
+    "id": 887,
+    "name": "그웬",
+    "englishName": "Gwen",
+    "key": "Gwen"
+  },
+  {
+    "id": 120,
+    "name": "헤카림",
+    "englishName": "Hecarim",
+    "key": "Hecarim"
+  },
+  {
+    "id": 74,
+    "name": "하이머딩거",
+    "englishName": "Heimerdinger",
+    "key": "Heimerdinger"
+  },
+  {
+    "id": 910,
+    "name": "흐웨이",
+    "englishName": "Hwei",
+    "key": "Hwei"
+  },
+  {
+    "id": 420,
+    "name": "일라오이",
+    "englishName": "Illaoi",
+    "key": "Illaoi"
+  },
+  {
+    "id": 39,
+    "name": "이렐리아",
+    "englishName": "Irelia",
+    "key": "Irelia"
+  },
+  {
+    "id": 427,
+    "name": "아이번",
+    "englishName": "Ivern",
+    "key": "Ivern"
+  },
+  {
+    "id": 40,
+    "name": "잔나",
+    "englishName": "Janna",
+    "key": "Janna"
+  },
+  {
+    "id": 59,
+    "name": "자르반 4세",
+    "englishName": "Jarvan IV",
+    "key": "JarvanIV"
+  },
+  {
+    "id": 24,
+    "name": "잭스",
+    "englishName": "Jax",
+    "key": "Jax"
+  },
+  {
+    "id": 126,
+    "name": "제이스",
+    "englishName": "Jayce",
+    "key": "Jayce"
+  },
+  {
+    "id": 202,
+    "name": "진",
+    "englishName": "Jhin",
+    "key": "Jhin"
+  },
+  {
+    "id": 222,
+    "name": "징크스",
+    "englishName": "Jinx",
+    "key": "Jinx"
+  },
+  {
+    "id": 145,
+    "name": "카이사",
+    "englishName": "Kai'Sa",
+    "key": "Kaisa"
+  },
+  {
+    "id": 429,
+    "name": "칼리스타",
+    "englishName": "Kalista",
+    "key": "Kalista"
+  },
+  {
+    "id": 43,
+    "name": "카르마",
+    "englishName": "Karma",
+    "key": "Karma"
+  },
+  {
+    "id": 30,
+    "name": "카서스",
+    "englishName": "Karthus",
+    "key": "Karthus"
+  },
+  {
+    "id": 38,
+    "name": "카사딘",
+    "englishName": "Kassadin",
+    "key": "Kassadin"
+  },
+  {
+    "id": 55,
+    "name": "카타리나",
+    "englishName": "Katarina",
+    "key": "Katarina"
+  },
+  {
+    "id": 10,
+    "name": "케일",
+    "englishName": "Kayle",
+    "key": "Kayle"
+  },
+  {
+    "id": 141,
+    "name": "케인",
+    "englishName": "Kayn",
+    "key": "Kayn"
+  },
+  {
+    "id": 85,
+    "name": "케넨",
+    "englishName": "Kennen",
+    "key": "Kennen"
+  },
+  {
+    "id": 121,
+    "name": "카직스",
+    "englishName": "Kha'Zix",
+    "key": "Khazix"
+  },
+  {
+    "id": 203,
+    "name": "킨드레드",
+    "englishName": "Kindred",
+    "key": "Kindred"
+  },
+  {
+    "id": 240,
+    "name": "클레드",
+    "englishName": "Kled",
+    "key": "Kled"
+  },
+  {
+    "id": 96,
+    "name": "코그모",
+    "englishName": "Kog'Maw",
+    "key": "KogMaw"
+  },
+  {
+    "id": 897,
+    "name": "크산테",
+    "englishName": "K'Sante",
+    "key": "KSante"
+  },
+  {
+    "id": 7,
+    "name": "르블랑",
+    "englishName": "LeBlanc",
+    "key": "Leblanc"
+  },
+  {
+    "id": 64,
+    "name": "리 신",
+    "englishName": "Lee Sin",
+    "key": "LeeSin"
+  },
+  {
+    "id": 89,
+    "name": "레오나",
+    "englishName": "Leona",
+    "key": "Leona"
+  },
+  {
+    "id": 876,
+    "name": "릴리아",
+    "englishName": "Lillia",
+    "key": "Lillia"
+  },
+  {
+    "id": 127,
+    "name": "리산드라",
+    "englishName": "Lissandra",
+    "key": "Lissandra"
+  },
+  {
+    "id": 805,
+    "name": "로크",
+    "englishName": "Locke",
+    "key": "Locke"
+  },
+  {
+    "id": 236,
+    "name": "루시안",
+    "englishName": "Lucian",
+    "key": "Lucian"
+  },
+  {
+    "id": 117,
+    "name": "룰루",
+    "englishName": "Lulu",
+    "key": "Lulu"
+  },
+  {
+    "id": 99,
+    "name": "럭스",
+    "englishName": "Lux",
+    "key": "Lux"
+  },
+  {
+    "id": 54,
+    "name": "말파이트",
+    "englishName": "Malphite",
+    "key": "Malphite"
+  },
+  {
+    "id": 90,
+    "name": "말자하",
+    "englishName": "Malzahar",
+    "key": "Malzahar"
+  },
+  {
+    "id": 57,
+    "name": "마오카이",
+    "englishName": "Maokai",
+    "key": "Maokai"
+  },
+  {
+    "id": 11,
+    "name": "마스터 이",
+    "englishName": "Master Yi",
+    "key": "MasterYi"
+  },
+  {
+    "id": 800,
+    "name": "멜",
+    "englishName": "Mel",
+    "key": "Mel"
+  },
+  {
+    "id": 902,
+    "name": "밀리오",
+    "englishName": "Milio",
+    "key": "Milio"
+  },
+  {
+    "id": 21,
+    "name": "미스 포츈",
+    "englishName": "Miss Fortune",
+    "key": "MissFortune"
+  },
+  {
+    "id": 62,
+    "name": "오공",
+    "englishName": "Wukong",
+    "key": "MonkeyKing"
+  },
+  {
+    "id": 82,
+    "name": "모데카이저",
+    "englishName": "Mordekaiser",
+    "key": "Mordekaiser"
+  },
+  {
+    "id": 25,
+    "name": "모르가나",
+    "englishName": "Morgana",
+    "key": "Morgana"
+  },
+  {
+    "id": 950,
+    "name": "나피리",
+    "englishName": "Naafiri",
+    "key": "Naafiri"
+  },
+  {
+    "id": 267,
+    "name": "나미",
+    "englishName": "Nami",
+    "key": "Nami"
+  },
+  {
+    "id": 75,
+    "name": "나서스",
+    "englishName": "Nasus",
+    "key": "Nasus"
+  },
+  {
+    "id": 111,
+    "name": "노틸러스",
+    "englishName": "Nautilus",
+    "key": "Nautilus"
+  },
+  {
+    "id": 518,
+    "name": "니코",
+    "englishName": "Neeko",
+    "key": "Neeko"
+  },
+  {
+    "id": 76,
+    "name": "니달리",
+    "englishName": "Nidalee",
+    "key": "Nidalee"
+  },
+  {
+    "id": 895,
+    "name": "닐라",
+    "englishName": "Nilah",
+    "key": "Nilah"
+  },
+  {
+    "id": 56,
+    "name": "녹턴",
+    "englishName": "Nocturne",
+    "key": "Nocturne"
+  },
+  {
+    "id": 20,
+    "name": "누누와 윌럼프",
+    "englishName": "Nunu & Willump",
+    "key": "Nunu"
+  },
+  {
+    "id": 2,
+    "name": "올라프",
+    "englishName": "Olaf",
+    "key": "Olaf"
+  },
+  {
+    "id": 61,
+    "name": "오리아나",
+    "englishName": "Orianna",
+    "key": "Orianna"
+  },
+  {
+    "id": 516,
+    "name": "오른",
+    "englishName": "Ornn",
+    "key": "Ornn"
+  },
+  {
+    "id": 80,
+    "name": "판테온",
+    "englishName": "Pantheon",
+    "key": "Pantheon"
+  },
+  {
+    "id": 78,
+    "name": "뽀삐",
+    "englishName": "Poppy",
+    "key": "Poppy"
+  },
+  {
+    "id": 555,
+    "name": "파이크",
+    "englishName": "Pyke",
+    "key": "Pyke"
+  },
+  {
+    "id": 246,
+    "name": "키아나",
+    "englishName": "Qiyana",
+    "key": "Qiyana"
+  },
+  {
+    "id": 133,
+    "name": "퀸",
+    "englishName": "Quinn",
+    "key": "Quinn"
+  },
+  {
+    "id": 497,
+    "name": "라칸",
+    "englishName": "Rakan",
+    "key": "Rakan"
+  },
+  {
+    "id": 33,
+    "name": "람머스",
+    "englishName": "Rammus",
+    "key": "Rammus"
+  },
+  {
+    "id": 421,
+    "name": "렉사이",
+    "englishName": "Rek'Sai",
+    "key": "RekSai"
+  },
+  {
+    "id": 526,
+    "name": "렐",
+    "englishName": "Rell",
+    "key": "Rell"
+  },
+  {
+    "id": 888,
+    "name": "레나타 글라스크",
+    "englishName": "Renata Glasc",
+    "key": "Renata"
+  },
+  {
+    "id": 58,
+    "name": "레넥톤",
+    "englishName": "Renekton",
+    "key": "Renekton"
+  },
+  {
+    "id": 107,
+    "name": "렝가",
+    "englishName": "Rengar",
+    "key": "Rengar"
+  },
+  {
+    "id": 92,
+    "name": "리븐",
+    "englishName": "Riven",
+    "key": "Riven"
+  },
+  {
+    "id": 68,
+    "name": "럼블",
+    "englishName": "Rumble",
+    "key": "Rumble"
+  },
+  {
+    "id": 13,
+    "name": "라이즈",
+    "englishName": "Ryze",
+    "key": "Ryze"
+  },
+  {
+    "id": 360,
+    "name": "사미라",
+    "englishName": "Samira",
+    "key": "Samira"
+  },
+  {
+    "id": 113,
+    "name": "세주아니",
+    "englishName": "Sejuani",
+    "key": "Sejuani"
+  },
+  {
+    "id": 235,
+    "name": "세나",
+    "englishName": "Senna",
+    "key": "Senna"
+  },
+  {
+    "id": 147,
+    "name": "세라핀",
+    "englishName": "Seraphine",
+    "key": "Seraphine"
+  },
+  {
+    "id": 875,
+    "name": "세트",
+    "englishName": "Sett",
+    "key": "Sett"
+  },
+  {
+    "id": 35,
+    "name": "샤코",
+    "englishName": "Shaco",
+    "key": "Shaco"
+  },
+  {
+    "id": 98,
+    "name": "쉔",
+    "englishName": "Shen",
+    "key": "Shen"
+  },
+  {
+    "id": 102,
+    "name": "쉬바나",
+    "englishName": "Shyvana",
+    "key": "Shyvana"
+  },
+  {
+    "id": 27,
+    "name": "신지드",
+    "englishName": "Singed",
+    "key": "Singed"
+  },
+  {
+    "id": 14,
+    "name": "사이온",
+    "englishName": "Sion",
+    "key": "Sion"
+  },
+  {
+    "id": 15,
+    "name": "시비르",
+    "englishName": "Sivir",
+    "key": "Sivir"
+  },
+  {
+    "id": 72,
+    "name": "스카너",
+    "englishName": "Skarner",
+    "key": "Skarner"
+  },
+  {
+    "id": 901,
+    "name": "스몰더",
+    "englishName": "Smolder",
+    "key": "Smolder"
+  },
+  {
+    "id": 37,
+    "name": "소나",
+    "englishName": "Sona",
+    "key": "Sona"
+  },
+  {
+    "id": 16,
+    "name": "소라카",
+    "englishName": "Soraka",
+    "key": "Soraka"
+  },
+  {
+    "id": 50,
+    "name": "스웨인",
+    "englishName": "Swain",
+    "key": "Swain"
+  },
+  {
+    "id": 517,
+    "name": "사일러스",
+    "englishName": "Sylas",
+    "key": "Sylas"
+  },
+  {
+    "id": 134,
+    "name": "신드라",
+    "englishName": "Syndra",
+    "key": "Syndra"
+  },
+  {
+    "id": 223,
+    "name": "탐 켄치",
+    "englishName": "Tahm Kench",
+    "key": "TahmKench"
+  },
+  {
+    "id": 163,
+    "name": "탈리야",
+    "englishName": "Taliyah",
+    "key": "Taliyah"
+  },
+  {
+    "id": 91,
+    "name": "탈론",
+    "englishName": "Talon",
+    "key": "Talon"
+  },
+  {
+    "id": 44,
+    "name": "타릭",
+    "englishName": "Taric",
+    "key": "Taric"
+  },
+  {
+    "id": 17,
+    "name": "티모",
+    "englishName": "Teemo",
+    "key": "Teemo"
+  },
+  {
+    "id": 412,
+    "name": "쓰레쉬",
+    "englishName": "Thresh",
+    "key": "Thresh"
+  },
+  {
+    "id": 18,
+    "name": "트리스타나",
+    "englishName": "Tristana",
+    "key": "Tristana"
+  },
+  {
+    "id": 48,
+    "name": "트런들",
+    "englishName": "Trundle",
+    "key": "Trundle"
+  },
+  {
+    "id": 23,
+    "name": "트린다미어",
+    "englishName": "Tryndamere",
+    "key": "Tryndamere"
+  },
+  {
+    "id": 4,
+    "name": "트위스티드 페이트",
+    "englishName": "Twisted Fate",
+    "key": "TwistedFate"
+  },
+  {
+    "id": 29,
+    "name": "트위치",
+    "englishName": "Twitch",
+    "key": "Twitch"
+  },
+  {
+    "id": 77,
+    "name": "우디르",
+    "englishName": "Udyr",
+    "key": "Udyr"
+  },
+  {
+    "id": 6,
+    "name": "우르곳",
+    "englishName": "Urgot",
+    "key": "Urgot"
+  },
+  {
+    "id": 110,
+    "name": "바루스",
+    "englishName": "Varus",
+    "key": "Varus"
+  },
+  {
+    "id": 67,
+    "name": "베인",
+    "englishName": "Vayne",
+    "key": "Vayne"
+  },
+  {
+    "id": 45,
+    "name": "베이가",
+    "englishName": "Veigar",
+    "key": "Veigar"
+  },
+  {
+    "id": 161,
+    "name": "벨코즈",
+    "englishName": "Vel'Koz",
+    "key": "Velkoz"
+  },
+  {
+    "id": 711,
+    "name": "벡스",
+    "englishName": "Vex",
+    "key": "Vex"
+  },
+  {
+    "id": 254,
+    "name": "바이",
+    "englishName": "Vi",
+    "key": "Vi"
+  },
+  {
+    "id": 234,
+    "name": "비에고",
+    "englishName": "Viego",
+    "key": "Viego"
+  },
+  {
+    "id": 112,
+    "name": "빅토르",
+    "englishName": "Viktor",
+    "key": "Viktor"
+  },
+  {
+    "id": 8,
+    "name": "블라디미르",
+    "englishName": "Vladimir",
+    "key": "Vladimir"
+  },
+  {
+    "id": 106,
+    "name": "볼리베어",
+    "englishName": "Volibear",
+    "key": "Volibear"
+  },
+  {
+    "id": 19,
+    "name": "워윅",
+    "englishName": "Warwick",
+    "key": "Warwick"
+  },
+  {
+    "id": 498,
+    "name": "자야",
+    "englishName": "Xayah",
+    "key": "Xayah"
+  },
+  {
+    "id": 101,
+    "name": "제라스",
+    "englishName": "Xerath",
+    "key": "Xerath"
+  },
+  {
+    "id": 5,
+    "name": "신 짜오",
+    "englishName": "Xin Zhao",
+    "key": "XinZhao"
+  },
+  {
+    "id": 157,
+    "name": "야스오",
+    "englishName": "Yasuo",
+    "key": "Yasuo"
+  },
+  {
+    "id": 777,
+    "name": "요네",
+    "englishName": "Yone",
+    "key": "Yone"
+  },
+  {
+    "id": 83,
+    "name": "요릭",
+    "englishName": "Yorick",
+    "key": "Yorick"
+  },
+  {
+    "id": 804,
+    "name": "유나라",
+    "englishName": "Yunara",
+    "key": "Yunara"
+  },
+  {
+    "id": 350,
+    "name": "유미",
+    "englishName": "Yuumi",
+    "key": "Yuumi"
+  },
+  {
+    "id": 904,
+    "name": "자헨",
+    "englishName": "Zaahen",
+    "key": "Zaahen"
+  },
+  {
+    "id": 154,
+    "name": "자크",
+    "englishName": "Zac",
+    "key": "Zac"
+  },
+  {
+    "id": 238,
+    "name": "제드",
+    "englishName": "Zed",
+    "key": "Zed"
+  },
+  {
+    "id": 221,
+    "name": "제리",
+    "englishName": "Zeri",
+    "key": "Zeri"
+  },
+  {
+    "id": 115,
+    "name": "직스",
+    "englishName": "Ziggs",
+    "key": "Ziggs"
+  },
+  {
+    "id": 26,
+    "name": "질리언",
+    "englishName": "Zilean",
+    "key": "Zilean"
+  },
+  {
+    "id": 142,
+    "name": "조이",
+    "englishName": "Zoe",
+    "key": "Zoe"
+  },
+  {
+    "id": 143,
+    "name": "자이라",
+    "englishName": "Zyra",
+    "key": "Zyra"
+  }
+]

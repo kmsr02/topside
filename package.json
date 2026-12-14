@@ -1,0 +1,9 @@
+{
+  "name": "topside-champion-pool",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "탑 챔피언 상성 수집과 개인 챔피언 폭 분석",
+  "scripts": { "start": "node server.mjs", "build:standalone": "node scripts/build-standalone.mjs", "test": "node --test test/*.test.mjs", "check": "node --check server.mjs && node --check lib/collector.mjs && node --check public/app.js && node --check public/analysis.js && node --check public/champions.js && node --check public/flow.js && node --check scripts/build-standalone.mjs" },
+  "engines": { "node": ">=20.3" }
+}

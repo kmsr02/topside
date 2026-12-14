@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff"><meta name="description" content="내 챔피언 폭의 빈틈을 찾고, 다음에 연습할 챔피언을 고르는 나만의 탑 챔피언 노트">
+  <title>TOPSIDE · 탑 챔피언 폭 분석</title>
+  <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/flow.css"><script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <div class="workspace">
+    <header class="topbar"><a class="brand" href="#overview" aria-label="TOPSIDE 처음으로">topside<span class="brand-dot">.</span></a><span class="header-note">나의 다음 한 수를 찾는 곳</span><button class="header-settings" data-action="navigate" data-view="settings" aria-label="개인 보정 및 설정"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3"/><circle cx="16" cy="17" r="3"/></svg><span>설정</span></button></header>
+    <main id="main" tabindex="-1"></main>
+    <footer><span>내 컴퓨터에 저장되는 챔피언 노트</span><span>Data from LOL.PS · 비공식 개인 도구</span></footer>
+  </div>
+  <dialog id="collect-dialog" class="modal"><div id="collect-content"></div></dialog>
+  <dialog id="detail-dialog" class="modal wide"><div id="detail-content"></div></dialog>
+  <dialog id="match-dialog" class="modal wide"><div id="match-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="selection-status" class="sr-only" role="status" aria-live="polite"></div>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+</body>
+</html>

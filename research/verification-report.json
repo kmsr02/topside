@@ -1,0 +1,225 @@
+{
+  "verifiedDateKST": "2026-11-16",
+  "scope": "계획 수정 및 소량 수집 가능성 검증. 프로그램 미구현.",
+  "conditions": {
+    "lane": "탑",
+    "region": "한국",
+    "rank": "에메랄드 이상",
+    "patch": "26.22",
+    "versionId": 159
+  },
+  "requirements": {
+    "classificationLabels": [
+      "매우 강세",
+      "근소 강세",
+      "근소 약세",
+      "매우 약세"
+    ],
+    "color": {
+      "strength": "green",
+      "weakness": "red",
+      "verySaturationPercent": 80,
+      "slightSaturationPercent": 30,
+      "saturationValuesAre": "초기 디자인 제안"
+    },
+    "decisionBasis": "반올림 전 원본 수치의 양측 차이. 실제 화면 강조 여부는 판정에 사용하지 않음.",
+    "thresholdComparison": "차이 >= 기준 또는 차이 <= -기준",
+    "neutralOrMissing": "판정 보류, 반반으로 추정하지 않음"
+  },
+  "verification": {
+    "rawSampleResponses": 3,
+    "httpStatus": 200,
+    "authenticated": false,
+    "boundaryChecks": 28,
+    "boundaryCheckResult": "passed",
+    "tierCounts": {
+      "1": 7,
+      "2": 17,
+      "3": 16,
+      "4": 20,
+      "5": 5
+    },
+    "eligibleChampionCount": 60,
+    "excludedTier5Count": 5,
+    "jaxListedOpponentCount": 34,
+    "rawPrecisionAvailable": true,
+    "pageHighlightLimitedToThreePerSide": true,
+    "initialHtmlContainsRequestedMetrics": false,
+    "crossOriginAllowOriginHeaderForLocalhost": "absent on all 5 sampled JSON responses",
+    "fullDatasetCollected": false,
+    "browserStoragePersistenceTested": false,
+    "automaticCollectionPolicyApproved": false
+  },
+  "technicalConclusion": "네 지표 원본·챔피언 티어·상대 목록의 소량 읽기와 수치 분류는 검증됨. 로컬 수집 도구 경유 방식이 적합하며 단일 HTML의 직접 교차 출처 읽기는 검증된 응답에서 허용되지 않음.",
+  "collectionConstraints": {
+    "robotsUrl": "https://lol.ps/robots.txt",
+    "robotsDisallow": "/api",
+    "note": "기술적 접근 성공은 전체 자동 수집 허용을 뜻하지 않음. 운영 수집 경로와 이용 조건은 별도 확인 필요."
+  },
+  "samples": [
+    {
+      "champion": "잭스",
+      "opponent": "신지드",
+      "championId": 24,
+      "opponentId": 27,
+      "sourceList": "difficult",
+      "sampleCount": 386,
+      "metrics": [
+        {
+          "metric": "15분 전 솔로킬",
+          "sourceField": "soloKillBefore15Min",
+          "champion1Value": 1.7797927461139897,
+          "champion2Value": 1.6010362694300517,
+          "delta": 0.17875647668393801,
+          "threshold": 0.4,
+          "thresholdDirection": 0
+        },
+        {
+          "metric": "15분 CS",
+          "sourceField": "csAt15Min",
+          "champion1Value": 116.94300518134715,
+          "champion2Value": 131.75129533678756,
+          "delta": -14.808290155440417,
+          "threshold": 10,
+          "thresholdDirection": -1
+        },
+        {
+          "metric": "15분 경험치",
+          "sourceField": "xpAt15Min",
+          "champion1Value": 8397.569948186529,
+          "champion2Value": 8603.30310880829,
+          "delta": -205.73316062176127,
+          "threshold": 200,
+          "thresholdDirection": -1
+        },
+        {
+          "metric": "포탑 방패",
+          "sourceField": "turretPlatesTaken",
+          "champion1Value": 2.2797927461139897,
+          "champion2Value": 1.4974093264248705,
+          "delta": 0.7823834196891193,
+          "threshold": 0.4,
+          "thresholdDirection": 1
+        }
+      ],
+      "favorableCount": 1,
+      "unfavorableCount": 2,
+      "classification": "매우 약세",
+      "sourceUrl": "https://lol.ps/versus?region=0&version=159&tier=2&lane=0&champion1=24&champion2=27"
+    },
+    {
+      "champion": "잭스",
+      "opponent": "볼리베어",
+      "championId": 24,
+      "opponentId": 106,
+      "sourceList": "easy",
+      "sampleCount": 616,
+      "metrics": [
+        {
+          "metric": "15분 전 솔로킬",
+          "sourceField": "soloKillBefore15Min",
+          "champion1Value": 2.1509740259740258,
+          "champion2Value": 1.1266233766233766,
+          "delta": 1.0243506493506491,
+          "threshold": 0.4,
+          "thresholdDirection": 1
+        },
+        {
+          "metric": "15분 CS",
+          "sourceField": "csAt15Min",
+          "champion1Value": 107.38798701298701,
+          "champion2Value": 97.43831168831169,
+          "delta": 9.949675324675326,
+          "threshold": 10,
+          "thresholdDirection": 0
+        },
+        {
+          "metric": "15분 경험치",
+          "sourceField": "xpAt15Min",
+          "champion1Value": 8561.824675324675,
+          "champion2Value": 7815.688311688312,
+          "delta": 746.1363636363631,
+          "threshold": 200,
+          "thresholdDirection": 1
+        },
+        {
+          "metric": "포탑 방패",
+          "sourceField": "turretPlatesTaken",
+          "champion1Value": 2.685064935064935,
+          "champion2Value": 1.4512987012987013,
+          "delta": 1.2337662337662336,
+          "threshold": 0.4,
+          "thresholdDirection": 1
+        }
+      ],
+      "favorableCount": 3,
+      "unfavorableCount": 0,
+      "classification": "매우 강세",
+      "sourceUrl": "https://lol.ps/versus?region=0&version=159&tier=2&lane=0&champion1=24&champion2=106"
+    },
+    {
+      "champion": "잭스",
+      "opponent": "가렌",
+      "championId": 24,
+      "opponentId": 86,
+      "sourceList": "difficult",
+      "sampleCount": 1704,
+      "metrics": [
+        {
+          "metric": "15분 전 솔로킬",
+          "sourceField": "soloKillBefore15Min",
+          "champion1Value": 1.534037558685446,
+          "champion2Value": 1.9231220657276995,
+          "delta": -0.3890845070422535,
+          "threshold": 0.4,
+          "thresholdDirection": 0
+        },
+        {
+          "metric": "15분 CS",
+          "sourceField": "csAt15Min",
+          "champion1Value": 106.15551643192488,
+          "champion2Value": 117.53051643192488,
+          "delta": -11.375,
+          "threshold": 10,
+          "thresholdDirection": -1
+        },
+        {
+          "metric": "15분 경험치",
+          "sourceField": "xpAt15Min",
+          "champion1Value": 8119.440727699531,
+          "champion2Value": 8745.835680751174,
+          "delta": -626.3949530516429,
+          "threshold": 200,
+          "thresholdDirection": -1
+        },
+        {
+          "metric": "포탑 방패",
+          "sourceField": "turretPlatesTaken",
+          "champion1Value": 1.9278169014084507,
+          "champion2Value": 2.318661971830986,
+          "delta": -0.39084507042253525,
+          "threshold": 0.4,
+          "thresholdDirection": 0
+        }
+      ],
+      "favorableCount": 0,
+      "unfavorableCount": 2,
+      "classification": "매우 약세",
+      "sourceUrl": "https://lol.ps/versus?region=0&version=159&tier=2&lane=0&champion1=24&champion2=86"
+    }
+  ],
+  "sourceFiles": [
+    "dW_AXPBH.js",
+    "BwMkDMEv.js",
+    "DcLG6AAy2.js",
+    "lolps-robots.txt",
+    "sample-tierlist.json",
+    "sample-jax-opponents.json"
+  ],
+  "unverified": [
+    "전체 대상 챔피언과 모든 조합의 데이터 존재 여부",
+    "전체 수집 소요 시간과 요청 제한",
+    "전체 자동 수집 허용 조건",
+    "브라우저 저장과 재실행 복원"
+  ]
+}

@@ -1,0 +1,11 @@
+.data/
+node_modules/
+*.log
+output/impeccable-runtime/
+.impeccable/review/
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/config.local.json
+
+dist/
+output/

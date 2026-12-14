@@ -1,0 +1,45 @@
+User-agent: *
+Disallow: /ps_admin
+Disallow: /ps_vip
+Disallow: /api
+Disallow: /summoner
+Disallow: /login
+Disallow: /logout
+Disallow: /member
+Disallow: /my_page
+Disallow: /signup
+Disallow: /test
+Disallow: /test-component
+Disallow: /statistics_test
+Disallow: /verify
+Disallow: /cdn-cgi
+Disallow: /en/ps_admin
+Disallow: /en/ps_vip
+Disallow: /en/summoner
+Disallow: /en/login
+Disallow: /en/logout
+Disallow: /en/member
+Disallow: /en/my_page
+Disallow: /en/signup
+Disallow: /en/test
+Disallow: /en/test-component
+Disallow: /en/statistics_test
+Disallow: /en/verify
+Disallow: /cn/ps_admin
+Disallow: /cn/ps_vip
+Disallow: /cn/summoner
+Disallow: /cn/login
+Disallow: /cn/logout
+Disallow: /cn/member
+Disallow: /cn/my_page
+Disallow: /cn/signup
+Disallow: /cn/test
+Disallow: /cn/test-component
+Disallow: /cn/statistics_test
+Disallow: /cn/verify
+
+User-agent: AhrefsBot
+Disallow: /
+
+Sitemap: https://lol.ps/sitemap.xml
+
